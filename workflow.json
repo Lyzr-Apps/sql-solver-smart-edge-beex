@@ -1,0 +1,39 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Query",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "sql_query_agent",
+      "type": "Agent",
+      "label": "SQL Query Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "SQL Response",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "sql_query_agent"
+    },
+    {
+      "source": "sql_query_agent",
+      "target": "output_node"
+    }
+  ],
+  "agents": {
+    "sql_query_agent": {
+      "id": "69a002175c89478b3d07716a",
+      "name": "SQL Query Agent",
+      "type": "single"
+    }
+  }
+}

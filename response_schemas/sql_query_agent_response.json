@@ -1,0 +1,22 @@
+{
+  "agent_name": "SQL Query Agent",
+  "agent_id": "69a002175c89478b3d07716a",
+  "description": "Comprehensive SQL assistant that generates queries from natural language descriptions, debugs and fixes broken queries, optimizes slow queries with performance recommendations, explains SQL concepts with inline annotations, and adapts output to the user's selected database dialect. Maintains conversation context for iterative query refinement.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "query": "string",
+    "explanation": "string",
+    "dialect_notes": "string",
+    "optimization_tips": "string",
+    "summary": "string"
+  },
+  "example_response": {
+    "query": "The generated or optimized SQL query",
+    "explanation": "Step-by-step explanation of the query logic",
+    "dialect_notes": "Notes specific to the selected database dialect",
+    "optimization_tips": "Performance optimization suggestions",
+    "summary": "Brief summary of what the query does"
+  }
+}

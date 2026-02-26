@@ -1,0 +1,14 @@
+{
+  "agent_name": "SQL Query Agent",
+  "agent_id": "69a002175c89478b3d07716a",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "query": "string - The generated or optimized SQL query",
+    "explanation": "string - Step-by-step explanation of the query logic",
+    "dialect_notes": "string - Notes specific to the selected database dialect",
+    "optimization_tips": "string - Performance optimization suggestions",
+    "summary": "string - Brief summary of what the query does"
+  }
+}

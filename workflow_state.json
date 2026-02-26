@@ -1,0 +1,12 @@
+{
+  "agents": {
+    "sql_query_agent": {
+      "agent_id": "69a002175c89478b3d07716a",
+      "name": "SQL Query Agent",
+      "type": "single",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.3
+    }
+  }
+}
